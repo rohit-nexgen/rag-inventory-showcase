@@ -1,0 +1,15 @@
+# Backend API dependencies (api/). Free packages only.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-multipart>=0.0.9   # document upload (multipart/form-data)
+httpx>=0.27              # FastAPI TestClient
+
+# Tests
+pytest>=8.0
+
+# Needed only when LangMind's rag_inventory package is present (it is auto-detected).
+# If rag_inventory ships its own requirements file, install that instead.
+langchain-core>=0.3
+scikit-learn>=1.4
+numpy>=1.26

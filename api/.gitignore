@@ -1,0 +1,15 @@
+# Local secrets / environment (keys belong outside the repo; these are belt-and-braces)
+.env
+.env.*
+*.key
+*.keys
+api_keys
+api_keys.*
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.pytest_cache/
