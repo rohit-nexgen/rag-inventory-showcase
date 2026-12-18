@@ -1,0 +1,4490 @@
+{
+  "generated_at": "2026-12-18T11:42:50-05:00",
+  "data_label": "SYNTHETIC DATA - generated for demo purposes, not real inventory",
+  "synthetic_data": true,
+  "source_path": "/workspace/github-projects/rag-inventory-showcase/rag_inventory/data/synthetic_inventory_5200.csv",
+  "inventory_items": 5200,
+  "indexed_documents": 5203,
+  "provider": "local",
+  "answer_model": "local deterministic extractive model (not an LLM)",
+  "python": "3.13.5",
+  "splits": {
+    "train": 3057,
+    "dev": 1092,
+    "test": 1051
+  },
+  "tuning": {
+    "tuned_on": "dev split only",
+    "hybrid_alpha_selected": 0.5,
+    "hybrid_alpha_dev_scores": {
+      "0.0": {
+        "hit_rate@1": 0.9705882352941176,
+        "hit_rate@3": 1.0,
+        "hit_rate@5": 1.0,
+        "recall@1": 0.912679326912434,
+        "recall@3": 0.9154656184590575,
+        "recall@5": 0.9182519100056808,
+        "mrr": 0.9852941176470589,
+        "n_questions": 68
+      },
+      "0.25": {
+        "hit_rate@1": 0.9852941176470589,
+        "hit_rate@3": 1.0,
+        "hit_rate@5": 1.0,
+        "recall@1": 0.912912753616449,
+        "recall@3": 0.9156990451630724,
+        "recall@5": 0.9184853367096959,
+        "mrr": 0.9926470588235294,
+        "n_questions": 68
+      },
+      "0.5": {
+        "hit_rate@1": 1.0,
+        "hit_rate@3": 1.0,
+        "hit_rate@5": 1.0,
+        "recall@1": 0.9131578516556647,
+        "recall@3": 0.9159441432022881,
+        "recall@5": 0.9187304347489116,
+        "mrr": 1.0,
+        "n_questions": 68
+      },
+      "0.75": {
+        "hit_rate@1": 1.0,
+        "hit_rate@3": 1.0,
+        "hit_rate@5": 1.0,
+        "recall@1": 0.9131578516556647,
+        "recall@3": 0.9159441432022881,
+        "recall@5": 0.9187304347489116,
+        "mrr": 1.0,
+        "n_questions": 68
+      },
+      "1.0": {
+        "hit_rate@1": 1.0,
+        "hit_rate@3": 1.0,
+        "hit_rate@5": 1.0,
+        "recall@1": 0.9131578516556647,
+        "recall@3": 0.9159441432022881,
+        "recall@5": 0.9187304347489116,
+        "mrr": 1.0,
+        "n_questions": 68
+      }
+    },
+    "dev_questions": 80
+  },
+  "evaluation_questions": 199,
+  "question_overlap_dev_test": 0,
+  "question_overlap_definition": "distinct normalized question texts (lowercase, whitespace collapsed) shared by dev and test",
+  "test_questions_removed_by_leakage_guard": 0,
+  "dev_questions": 80,
+  "duplicate_questions_within_dev": 0,
+  "duplicate_questions_within_test": 0,
+  "retrieval_test": {
+    "hybrid": {
+      "hit_rate@1": 0.9881656804733728,
+      "hit_rate@3": 1.0,
+      "hit_rate@5": 1.0,
+      "recall@1": 0.9299038771532334,
+      "recall@3": 0.9319165190022736,
+      "recall@5": 0.9341222140743617,
+      "mrr": 0.9921104536489153,
+      "n_questions": 169
+    },
+    "vector": {
+      "hit_rate@1": 0.9881656804733728,
+      "hit_rate@3": 1.0,
+      "hit_rate@5": 1.0,
+      "recall@1": 0.9299038771532334,
+      "recall@3": 0.9321095722253208,
+      "recall@5": 0.9343152672974087,
+      "mrr": 0.9940828402366864,
+      "n_questions": 169
+    },
+    "keyword": {
+      "hit_rate@1": 0.4437869822485207,
+      "hit_rate@3": 0.4556213017751479,
+      "hit_rate@5": 1.0,
+      "recall@1": 0.3855251789283814,
+      "recall@3": 0.3875378207774218,
+      "recall@5": 0.9341222140743617,
+      "mrr": 0.5838264299802761,
+      "n_questions": 169
+    }
+  },
+  "answers_test": {
+    "summary": {
+      "n_answerable": 169,
+      "n_unanswerable": 30,
+      "expected_facts_present_rate": 1.0,
+      "answer_has_citation_rate": 1.0,
+      "citations_refer_to_retrieved_rate": 1.0,
+      "citations_relevant_rate": 1.0,
+      "answerable_pass_rate": 1.0,
+      "unanswerable_refusal_rate": 1.0,
+      "by_type_pass_rate": {
+        "document": 1.0,
+        "item_lookup": 1.0,
+        "list": 1.0,
+        "unanswerable": 1.0
+      }
+    },
+    "rows": [
+      {
+        "id": "stock_by_id:SYN-01699",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-01699?",
+        "answer": "The stock status of Pro Coffee Beans White M695 is in stock (quantity 259). [SYN-01699]",
+        "citations": [
+          "SYN-01699"
+        ],
+        "retrieved_ids": [
+          "SYN-01699",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00434",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Compact First Aid Kit Black M646?",
+        "answer": "The supplier of Compact First Aid Kit Black M646 is Ironvale Trading. [SYN-00434]",
+        "citations": [
+          "SYN-00434"
+        ],
+        "retrieved_ids": [
+          "SYN-00434",
+          "SYN-02734",
+          "SYN-03424",
+          "SYN-04734",
+          "SYN-02614"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-00988",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Eco Rack Shelf Silver M840?",
+        "answer": "The warehouse of Eco Rack Shelf Silver M840 is WH-West. [SYN-00988]",
+        "citations": [
+          "SYN-00988"
+        ],
+        "retrieved_ids": [
+          "SYN-00988",
+          "SYN-04908",
+          "SYN-00748",
+          "SYN-03048",
+          "SYN-01248"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04074",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Portable Safety Gloves White M740?",
+        "answer": "The supplier of Portable Safety Gloves White M740 is Sunhollow Goods. [SYN-04074]",
+        "citations": [
+          "SYN-04074"
+        ],
+        "retrieved_ids": [
+          "SYN-04074",
+          "SYN-05024",
+          "SYN-05134",
+          "SYN-04384",
+          "SYN-02114"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-02565",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Premium Microfiber Cloth Small M418?",
+        "answer": "The warehouse of Premium Microfiber Cloth Small M418 is WH-South. [SYN-02565]",
+        "citations": [
+          "SYN-02565"
+        ],
+        "retrieved_ids": [
+          "SYN-02565",
+          "SYN-02235",
+          "SYN-04525",
+          "SYN-04725",
+          "SYN-04705"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-03999",
+        "type": "item_lookup",
+        "question": "What category is SYN-03999?",
+        "answer": "The category of Eco Snack Mix Small M557 is Breakroom. [SYN-03999]",
+        "citations": [
+          "SYN-03999"
+        ],
+        "retrieved_ids": [
+          "SYN-03999",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03605",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03605?",
+        "answer": "The stock status of Industrial Floor Cleaner Blue M232 is in stock (quantity 163). [SYN-03605]",
+        "citations": [
+          "SYN-03605"
+        ],
+        "retrieved_ids": [
+          "SYN-03605",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01381",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Eco Mechanical Keyboard Medium M674?",
+        "answer": "The warehouse of Eco Mechanical Keyboard Medium M674 is WH-South. [SYN-01381]",
+        "citations": [
+          "SYN-01381"
+        ],
+        "retrieved_ids": [
+          "SYN-01381",
+          "SYN-04231",
+          "SYN-04701",
+          "SYN-01941",
+          "SYN-03491"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00821",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Deluxe LED Monitor White M834?",
+        "answer": "The supplier of Deluxe LED Monitor White M834 is Bluepeak Distributors. [SYN-00821]",
+        "citations": [
+          "SYN-00821"
+        ],
+        "retrieved_ids": [
+          "SYN-00821",
+          "SYN-03021",
+          "SYN-00011",
+          "SYN-03861",
+          "SYN-00851"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-01246",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-01246?",
+        "answer": "The unit price of Standard Utility Knife White M663 is $56.96. [SYN-01246]",
+        "citations": [
+          "SYN-01246"
+        ],
+        "retrieved_ids": [
+          "SYN-01246",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-03749",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-03749?",
+        "answer": "The unit price of Pro Napkins Grey M541 is $26.03. [SYN-03749]",
+        "citations": [
+          "SYN-03749"
+        ],
+        "retrieved_ids": [
+          "SYN-03749",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04539",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Heavy-Duty Bottled Water Case White M196?",
+        "answer": "The supplier of Heavy-Duty Bottled Water Case White M196 is Cedarline Wholesale. [SYN-04539]",
+        "citations": [
+          "SYN-04539"
+        ],
+        "retrieved_ids": [
+          "SYN-04539",
+          "SYN-04909",
+          "SYN-02619",
+          "SYN-01219",
+          "SYN-04999"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04055",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Portable Trash Bags White M290?",
+        "answer": "The supplier of Portable Trash Bags White M290 is Sunhollow Goods. [SYN-04055]",
+        "citations": [
+          "SYN-04055"
+        ],
+        "retrieved_ids": [
+          "SYN-04055",
+          "SYN-02385",
+          "SYN-01455",
+          "SYN-02925",
+          "SYN-00825"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01799",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Heavy-Duty Oat Milk Carton Small M439?",
+        "answer": "The warehouse of Heavy-Duty Oat Milk Carton Small M439 is WH-North. [SYN-01799]",
+        "citations": [
+          "SYN-01799"
+        ],
+        "retrieved_ids": [
+          "SYN-01799",
+          "SYN-00459",
+          "SYN-03509",
+          "SYN-02039",
+          "SYN-00199"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-05064",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-05064?",
+        "answer": "The unit price of Deluxe Fire Extinguisher Medium M527 is $49.17. [SYN-05064]",
+        "citations": [
+          "SYN-05064"
+        ],
+        "retrieved_ids": [
+          "SYN-05064",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-02911",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Eco Webcam Red M607?",
+        "answer": "The warehouse of Eco Webcam Red M607 is WH-North. [SYN-02911]",
+        "citations": [
+          "SYN-02911"
+        ],
+        "retrieved_ids": [
+          "SYN-02911",
+          "SYN-03787",
+          "SYN-00771",
+          "SYN-04671",
+          "SYN-00811"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02743",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02743?",
+        "answer": "The stock status of Standard Packing Tape Black M417 is in stock (quantity 406). [SYN-02743]",
+        "citations": [
+          "SYN-02743"
+        ],
+        "retrieved_ids": [
+          "SYN-02743",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-04654",
+        "type": "item_lookup",
+        "question": "What category is SYN-04654?",
+        "answer": "The category of Industrial Ear Protection Silver M788 is Safety Equipment. [SYN-04654]",
+        "citations": [
+          "SYN-04654"
+        ],
+        "retrieved_ids": [
+          "SYN-04654",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03561",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03561?",
+        "answer": "The stock status of Portable Webcam Red M834 is in stock (quantity 474). [SYN-03561]",
+        "citations": [
+          "SYN-03561"
+        ],
+        "retrieved_ids": [
+          "SYN-03561",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01441",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Compact HDMI Cable Blue M426?",
+        "answer": "The warehouse of Compact HDMI Cable Blue M426 is WH-West. [SYN-01441]",
+        "citations": [
+          "SYN-01441"
+        ],
+        "retrieved_ids": [
+          "SYN-01441",
+          "SYN-04281",
+          "SYN-02571",
+          "SYN-02221",
+          "SYN-01001"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-02530",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Eco Light Panel Red M859?",
+        "answer": "The supplier of Eco Light Panel Red M859 is Larkfield Partners. [SYN-02530]",
+        "citations": [
+          "SYN-02530"
+        ],
+        "retrieved_ids": [
+          "SYN-02530",
+          "SYN-02860",
+          "SYN-00774",
+          "SYN-03980",
+          "SYN-01640"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-01674",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Compact Fire Extinguisher Small M208?",
+        "answer": "The supplier of Compact Fire Extinguisher Small M208 is Bluepeak Distributors. [SYN-01674]",
+        "citations": [
+          "SYN-01674"
+        ],
+        "retrieved_ids": [
+          "SYN-01674",
+          "SYN-05074",
+          "SYN-01314",
+          "SYN-01594",
+          "SYN-02184"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-01495",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-01495?",
+        "answer": "The stock status of Deluxe Floor Cleaner Medium M981 is in stock (quantity 367). [SYN-01495]",
+        "citations": [
+          "SYN-01495"
+        ],
+        "retrieved_ids": [
+          "SYN-01495",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-03586",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-03586?",
+        "answer": "The unit price of Compact Tape Measure Medium M363 is $83.52. [SYN-03586]",
+        "citations": [
+          "SYN-03586"
+        ],
+        "retrieved_ids": [
+          "SYN-03586",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-02056",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-02056?",
+        "answer": "The unit price of Deluxe Cordless Drill Medium M581 is $27.77. [SYN-02056]",
+        "citations": [
+          "SYN-02056"
+        ],
+        "retrieved_ids": [
+          "SYN-02056",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-00022",
+        "type": "item_lookup",
+        "question": "What category is SYN-00022?",
+        "answer": "The category of Deluxe File Folder Silver M107 is Office Supplies. [SYN-00022]",
+        "citations": [
+          "SYN-00022"
+        ],
+        "retrieved_ids": [
+          "SYN-00022",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-04279",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-04279?",
+        "answer": "The unit price of Eco Bottled Water Case White M932 is $66.33. [SYN-04279]",
+        "citations": [
+          "SYN-04279"
+        ],
+        "retrieved_ids": [
+          "SYN-04279",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-00965",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Eco Floor Cleaner Green M938?",
+        "answer": "The warehouse of Eco Floor Cleaner Green M938 is WH-South. [SYN-00965]",
+        "citations": [
+          "SYN-00965"
+        ],
+        "retrieved_ids": [
+          "SYN-00965",
+          "SYN-04615",
+          "SYN-02785",
+          "SYN-01195",
+          "SYN-01545"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-05166",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-05166?",
+        "answer": "The unit price of Eco Adjustable Wrench Large M952 is $87.92. [SYN-05166]",
+        "citations": [
+          "SYN-05166"
+        ],
+        "retrieved_ids": [
+          "SYN-05166",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00953",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Basic Poly Mailer White M355?",
+        "answer": "The supplier of Basic Poly Mailer White M355 is Ironvale Trading. [SYN-00953]",
+        "citations": [
+          "SYN-00953"
+        ],
+        "retrieved_ids": [
+          "SYN-00953",
+          "SYN-00323",
+          "SYN-01873",
+          "SYN-02453",
+          "SYN-04163"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-02860",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Eco Light Panel Red M626?",
+        "answer": "The warehouse of Eco Light Panel Red M626 is WH-North. [SYN-02860]",
+        "citations": [
+          "SYN-02860"
+        ],
+        "retrieved_ids": [
+          "SYN-02860",
+          "SYN-02530",
+          "SYN-03980",
+          "SYN-01640",
+          "SYN-00980"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-00163",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-00163?",
+        "answer": "The unit price of Pro Foam Sheet Blue M550 is $57.56. [SYN-00163]",
+        "citations": [
+          "SYN-00163"
+        ],
+        "retrieved_ids": [
+          "SYN-00163",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-00007",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-00007?",
+        "answer": "The stock status of Standard Filing Cabinet White M975 is in stock (quantity 442). [SYN-00007]",
+        "citations": [
+          "SYN-00007"
+        ],
+        "retrieved_ids": [
+          "SYN-00007",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-02250",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Eco Desk Lamp Small M835?",
+        "answer": "The supplier of Eco Desk Lamp Small M835 is Ironvale Trading. [SYN-02250]",
+        "citations": [
+          "SYN-02250"
+        ],
+        "retrieved_ids": [
+          "SYN-02250",
+          "SYN-03103",
+          "SYN-04362",
+          "SYN-04386",
+          "SYN-00822"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-04437",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Basic Monitor Stand Silver M831?",
+        "answer": "The warehouse of Basic Monitor Stand Silver M831 is WH-East. [SYN-04437]",
+        "citations": [
+          "SYN-04437"
+        ],
+        "retrieved_ids": [
+          "SYN-04437",
+          "SYN-03957",
+          "SYN-04837",
+          "SYN-01967",
+          "SYN-00317"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03874",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03874?",
+        "answer": "The stock status of Basic Respirator Mask Medium M453 is in stock (quantity 282). [SYN-03874]",
+        "citations": [
+          "SYN-03874"
+        ],
+        "retrieved_ids": [
+          "SYN-03874",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00661",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Basic Bluetooth Speaker Green M962?",
+        "answer": "The supplier of Basic Bluetooth Speaker Green M962 is Cedarline Wholesale. [SYN-00661]",
+        "citations": [
+          "SYN-00661"
+        ],
+        "retrieved_ids": [
+          "SYN-00661",
+          "SYN-02451",
+          "SYN-02761",
+          "SYN-05031",
+          "SYN-01511"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-05016",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-05016?",
+        "answer": "The stock status of Eco Pliers Grey M767 is in stock (quantity 247). [SYN-05016]",
+        "citations": [
+          "SYN-05016"
+        ],
+        "retrieved_ids": [
+          "SYN-05016",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04691",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Portable LED Monitor Black M440?",
+        "answer": "The supplier of Portable LED Monitor Black M440 is Larkfield Partners. [SYN-04691]",
+        "citations": [
+          "SYN-04691"
+        ],
+        "retrieved_ids": [
+          "SYN-04691",
+          "SYN-02241",
+          "SYN-03791",
+          "SYN-04491",
+          "SYN-04191"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-03531",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Industrial LED Monitor Silver M573?",
+        "answer": "The supplier of Industrial LED Monitor Silver M573 is Bluepeak Distributors. [SYN-03531]",
+        "citations": [
+          "SYN-03531"
+        ],
+        "retrieved_ids": [
+          "SYN-03531",
+          "SYN-01561",
+          "SYN-01491",
+          "SYN-03851",
+          "SYN-00301"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-03474",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Basic First Aid Kit Red M906?",
+        "answer": "The warehouse of Basic First Aid Kit Red M906 is WH-South. [SYN-03474]",
+        "citations": [
+          "SYN-03474"
+        ],
+        "retrieved_ids": [
+          "SYN-03474",
+          "SYN-01564",
+          "SYN-03994",
+          "SYN-04754",
+          "SYN-02414"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02067",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02067?",
+        "answer": "The stock status of Premium Standing Desk Large M295 is in stock (quantity 477). [SYN-02067]",
+        "citations": [
+          "SYN-02067"
+        ],
+        "retrieved_ids": [
+          "SYN-02067",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-03003",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Compact Corrugated Box Large M181?",
+        "answer": "The supplier of Compact Corrugated Box Large M181 is Larkfield Partners. [SYN-03003]",
+        "citations": [
+          "SYN-03003"
+        ],
+        "retrieved_ids": [
+          "SYN-03003",
+          "SYN-03193",
+          "SYN-04993",
+          "SYN-04203",
+          "SYN-00693"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-03098",
+        "type": "item_lookup",
+        "question": "What category is SYN-03098?",
+        "answer": "The category of Compact Wi-Fi Router Large M974 is Networking. [SYN-03098]",
+        "citations": [
+          "SYN-03098"
+        ],
+        "retrieved_ids": [
+          "SYN-03098",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01344",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Premium Safety Gloves White M528?",
+        "answer": "The warehouse of Premium Safety Gloves White M528 is WH-South. [SYN-01344]",
+        "citations": [
+          "SYN-01344"
+        ],
+        "retrieved_ids": [
+          "SYN-01344",
+          "SYN-03864",
+          "SYN-03444",
+          "SYN-03484",
+          "SYN-04894"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02933",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02933?",
+        "answer": "The stock status of Deluxe Corrugated Box Medium M526 is in stock (quantity 52). [SYN-02933]",
+        "citations": [
+          "SYN-02933"
+        ],
+        "retrieved_ids": [
+          "SYN-02933",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-04721",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-04721?",
+        "answer": "The stock status of Deluxe LED Monitor Silver M419 is in stock (quantity 264). [SYN-04721]",
+        "citations": [
+          "SYN-04721"
+        ],
+        "retrieved_ids": [
+          "SYN-04721",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00245",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Basic Trash Bags Silver M557?",
+        "answer": "The supplier of Basic Trash Bags Silver M557 is Sunhollow Goods. [SYN-00245]",
+        "citations": [
+          "SYN-00245"
+        ],
+        "retrieved_ids": [
+          "SYN-00245",
+          "SYN-01795",
+          "SYN-03725",
+          "SYN-05175",
+          "SYN-01555"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-02656",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Basic Screwdriver Set Blue M118?",
+        "answer": "The warehouse of Basic Screwdriver Set Blue M118 is WH-South. [SYN-02656]",
+        "citations": [
+          "SYN-02656"
+        ],
+        "retrieved_ids": [
+          "SYN-02656",
+          "SYN-03836",
+          "SYN-01206",
+          "SYN-01876",
+          "SYN-01546"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02025",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02025?",
+        "answer": "The stock status of Compact Floor Cleaner Blue M920 is in stock (quantity 189). [SYN-02025]",
+        "citations": [
+          "SYN-02025"
+        ],
+        "retrieved_ids": [
+          "SYN-02025",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-02671",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-02671?",
+        "answer": "The unit price of Heavy-Duty LED Monitor Silver M988 is $43.78. [SYN-02671]",
+        "citations": [
+          "SYN-02671"
+        ],
+        "retrieved_ids": [
+          "SYN-02671",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02878",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02878?",
+        "answer": "The stock status of Deluxe PoE Injector Red M650 is in stock (quantity 446). [SYN-02878]",
+        "citations": [
+          "SYN-02878"
+        ],
+        "retrieved_ids": [
+          "SYN-02878",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00544",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Eco Ear Protection Silver M307?",
+        "answer": "The supplier of Eco Ear Protection Silver M307 is Ironvale Trading. [SYN-00544]",
+        "citations": [
+          "SYN-00544"
+        ],
+        "retrieved_ids": [
+          "SYN-00544",
+          "SYN-00564",
+          "SYN-01975",
+          "SYN-04234",
+          "SYN-01164"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00320",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Basic Light Panel Red M600?",
+        "answer": "The supplier of Basic Light Panel Red M600 is Cedarline Wholesale. [SYN-00320]",
+        "citations": [
+          "SYN-00320"
+        ],
+        "retrieved_ids": [
+          "SYN-00320",
+          "SYN-02140",
+          "SYN-02370",
+          "SYN-01810",
+          "SYN-04170"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-03672",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Industrial File Folder Green M576?",
+        "answer": "The warehouse of Industrial File Folder Green M576 is WH-East. [SYN-03672]",
+        "citations": [
+          "SYN-03672"
+        ],
+        "retrieved_ids": [
+          "SYN-03672",
+          "SYN-04372",
+          "SYN-03012",
+          "SYN-02942",
+          "SYN-03342"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02889",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02889?",
+        "answer": "The stock status of Deluxe Snack Mix White M534 is in stock (quantity 225). [SYN-02889]",
+        "citations": [
+          "SYN-02889"
+        ],
+        "retrieved_ids": [
+          "SYN-02889",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-04223",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-04223?",
+        "answer": "The unit price of Heavy-Duty Stretch Film Black M810 is $37.98. [SYN-04223]",
+        "citations": [
+          "SYN-04223"
+        ],
+        "retrieved_ids": [
+          "SYN-04223",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-02655",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Portable Glass Cleaner Green M296?",
+        "answer": "The warehouse of Portable Glass Cleaner Green M296 is WH-West. [SYN-02655]",
+        "citations": [
+          "SYN-02655"
+        ],
+        "retrieved_ids": [
+          "SYN-02655",
+          "SYN-01315",
+          "SYN-02765",
+          "SYN-03565",
+          "SYN-03065"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-00841",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-00841?",
+        "answer": "The stock status of Industrial Mechanical Keyboard Red M854 is in stock (quantity 473). [SYN-00841]",
+        "citations": [
+          "SYN-00841"
+        ],
+        "retrieved_ids": [
+          "SYN-00841",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01118",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Compact Rack Shelf Grey M304?",
+        "answer": "The warehouse of Compact Rack Shelf Grey M304 is WH-East. [SYN-01118]",
+        "citations": [
+          "SYN-01118"
+        ],
+        "retrieved_ids": [
+          "SYN-01118",
+          "SYN-04798",
+          "SYN-01088",
+          "SYN-01538",
+          "SYN-04928"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-02340",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-02340?",
+        "answer": "The unit price of Deluxe Flood Light Silver M680 is $32.28. [SYN-02340]",
+        "citations": [
+          "SYN-02340"
+        ],
+        "retrieved_ids": [
+          "SYN-02340",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-03455",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Premium Glass Cleaner Silver M332?",
+        "answer": "The supplier of Premium Glass Cleaner Silver M332 is Cedarline Wholesale. [SYN-03455]",
+        "citations": [
+          "SYN-03455"
+        ],
+        "retrieved_ids": [
+          "SYN-03455",
+          "SYN-03165",
+          "SYN-02085",
+          "SYN-04595",
+          "SYN-04665"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-00597",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-00597?",
+        "answer": "The unit price of Eco Monitor Stand Silver M638 is $518.04. [SYN-00597]",
+        "citations": [
+          "SYN-00597"
+        ],
+        "retrieved_ids": [
+          "SYN-00597",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-02498",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Compact PoE Injector Grey M847?",
+        "answer": "The supplier of Compact PoE Injector Grey M847 is Larkfield Partners. [SYN-02498]",
+        "citations": [
+          "SYN-02498"
+        ],
+        "retrieved_ids": [
+          "SYN-02498",
+          "SYN-04108",
+          "SYN-02998",
+          "SYN-03258",
+          "SYN-01308"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-03017",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-03017?",
+        "answer": "The unit price of Standard Monitor Stand Red M165 is $37.13. [SYN-03017]",
+        "citations": [
+          "SYN-03017"
+        ],
+        "retrieved_ids": [
+          "SYN-03017",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-00959",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-00959?",
+        "answer": "The unit price of Basic Snack Mix Medium M198 is $32.83. [SYN-00959]",
+        "citations": [
+          "SYN-00959"
+        ],
+        "retrieved_ids": [
+          "SYN-00959",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-00589",
+        "type": "item_lookup",
+        "question": "What category is SYN-00589?",
+        "answer": "The category of Portable Coffee Beans Medium M851 is Breakroom. [SYN-00589]",
+        "citations": [
+          "SYN-00589"
+        ],
+        "retrieved_ids": [
+          "SYN-00589",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-00895",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Portable Microfiber Cloth Silver M598?",
+        "answer": "The warehouse of Portable Microfiber Cloth Silver M598 is WH-East. [SYN-00895]",
+        "citations": [
+          "SYN-00895"
+        ],
+        "retrieved_ids": [
+          "SYN-00895",
+          "SYN-02895",
+          "SYN-00015",
+          "SYN-01585",
+          "SYN-04855"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03681",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03681?",
+        "answer": "The stock status of Heavy-Duty Wireless Mouse Grey M718 is in stock (quantity 499). [SYN-03681]",
+        "citations": [
+          "SYN-03681"
+        ],
+        "retrieved_ids": [
+          "SYN-03681",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01215",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Premium Paper Towels Blue M405?",
+        "answer": "The warehouse of Premium Paper Towels Blue M405 is WH-North. [SYN-01215]",
+        "citations": [
+          "SYN-01215"
+        ],
+        "retrieved_ids": [
+          "SYN-01215",
+          "SYN-03775",
+          "SYN-01485",
+          "SYN-02145",
+          "SYN-04825"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-02664",
+        "type": "item_lookup",
+        "question": "What category is SYN-02664?",
+        "answer": "The category of Compact Safety Gloves Silver M729 is Safety Equipment. [SYN-02664]",
+        "citations": [
+          "SYN-02664"
+        ],
+        "retrieved_ids": [
+          "SYN-02664",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-01155",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-01155?",
+        "answer": "The stock status of Basic Disinfectant Spray White M694 is in stock (quantity 268). [SYN-01155]",
+        "citations": [
+          "SYN-01155"
+        ],
+        "retrieved_ids": [
+          "SYN-01155",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-02001",
+        "type": "item_lookup",
+        "question": "What category is SYN-02001?",
+        "answer": "The category of Premium Power Bank Blue M427 is Electronics. [SYN-02001]",
+        "citations": [
+          "SYN-02001"
+        ],
+        "retrieved_ids": [
+          "SYN-02001",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-05058",
+        "type": "item_lookup",
+        "question": "What category is SYN-05058?",
+        "answer": "The category of Premium Cat6 Cable Large M115 is Networking. [SYN-05058]",
+        "citations": [
+          "SYN-05058"
+        ],
+        "retrieved_ids": [
+          "SYN-05058",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03350",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03350?",
+        "answer": "The stock status of Basic Motion Sensor Light Black M556 is in stock (quantity 424). [SYN-03350]",
+        "citations": [
+          "SYN-03350"
+        ],
+        "retrieved_ids": [
+          "SYN-03350",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-02559",
+        "type": "item_lookup",
+        "question": "What category is SYN-02559?",
+        "answer": "The category of Heavy-Duty Paper Cups Blue M188 is Breakroom. [SYN-02559]",
+        "citations": [
+          "SYN-02559"
+        ],
+        "retrieved_ids": [
+          "SYN-02559",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-03041",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Pro LED Monitor Black M728?",
+        "answer": "The supplier of Pro LED Monitor Black M728 is Larkfield Partners. [SYN-03041]",
+        "citations": [
+          "SYN-03041"
+        ],
+        "retrieved_ids": [
+          "SYN-03041",
+          "SYN-01751",
+          "SYN-03881",
+          "SYN-01611",
+          "SYN-03331"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-04180",
+        "type": "item_lookup",
+        "question": "What category is SYN-04180?",
+        "answer": "The category of Compact Light Panel Small M107 is Lighting. [SYN-04180]",
+        "citations": [
+          "SYN-04180"
+        ],
+        "retrieved_ids": [
+          "SYN-04180",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03269",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03269?",
+        "answer": "The stock status of Compact Bottled Water Case Grey M702 is in stock (quantity 402). [SYN-03269]",
+        "citations": [
+          "SYN-03269"
+        ],
+        "retrieved_ids": [
+          "SYN-03269",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-01168",
+        "type": "item_lookup",
+        "question": "What category is SYN-01168?",
+        "answer": "The category of Eco Ethernet Switch Large M266 is Networking. [SYN-01168]",
+        "citations": [
+          "SYN-01168"
+        ],
+        "retrieved_ids": [
+          "SYN-01168",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04277",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Premium Lounge Sofa Blue M128?",
+        "answer": "The supplier of Premium Lounge Sofa Blue M128 is Larkfield Partners. [SYN-04277]",
+        "citations": [
+          "SYN-04277"
+        ],
+        "retrieved_ids": [
+          "SYN-04277",
+          "SYN-02507",
+          "SYN-03390",
+          "SYN-01007",
+          "SYN-00107"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-00887",
+        "type": "item_lookup",
+        "question": "What category is SYN-00887?",
+        "answer": "The category of Industrial Office Chair Medium M597 is Furniture. [SYN-00887]",
+        "citations": [
+          "SYN-00887"
+        ],
+        "retrieved_ids": [
+          "SYN-00887",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04077",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Compact Lounge Sofa Black M472?",
+        "answer": "The supplier of Compact Lounge Sofa Black M472 is Cedarline Wholesale. [SYN-04077]",
+        "citations": [
+          "SYN-04077"
+        ],
+        "retrieved_ids": [
+          "SYN-04077",
+          "SYN-02087",
+          "SYN-00337",
+          "SYN-00277",
+          "SYN-02467"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03244",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03244?",
+        "answer": "The stock status of Industrial First Aid Kit Grey M651 is in stock (quantity 232). [SYN-03244]",
+        "citations": [
+          "SYN-03244"
+        ],
+        "retrieved_ids": [
+          "SYN-03244",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04364",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Portable Hi-Vis Vest Small M323?",
+        "answer": "The supplier of Portable Hi-Vis Vest Small M323 is Northwind Supply Co. [SYN-04364]",
+        "citations": [
+          "SYN-04364"
+        ],
+        "retrieved_ids": [
+          "SYN-04364",
+          "SYN-01014",
+          "SYN-00354",
+          "SYN-05104",
+          "SYN-01414"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-02009",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-02009?",
+        "answer": "The unit price of Deluxe Napkins Silver M989 is $8.95. [SYN-02009]",
+        "citations": [
+          "SYN-02009"
+        ],
+        "retrieved_ids": [
+          "SYN-02009",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-05142",
+        "type": "item_lookup",
+        "question": "What category is SYN-05142?",
+        "answer": "The category of Premium Whiteboard Marker White M960 is Office Supplies. [SYN-05142]",
+        "citations": [
+          "SYN-05142"
+        ],
+        "retrieved_ids": [
+          "SYN-05142",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-00834",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-00834?",
+        "answer": "The stock status of Basic Hi-Vis Vest Silver M247 is in stock (quantity 88). [SYN-00834]",
+        "citations": [
+          "SYN-00834"
+        ],
+        "retrieved_ids": [
+          "SYN-00834",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01067",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Industrial Bookshelf Medium M406?",
+        "answer": "The warehouse of Industrial Bookshelf Medium M406 is WH-West. [SYN-01067]",
+        "citations": [
+          "SYN-01067"
+        ],
+        "retrieved_ids": [
+          "SYN-01067",
+          "SYN-02317",
+          "SYN-00295",
+          "SYN-02672",
+          "SYN-04057"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-04841",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-04841?",
+        "answer": "The stock status of Pro LED Monitor Medium M764 is in stock (quantity 377). [SYN-04841]",
+        "citations": [
+          "SYN-04841"
+        ],
+        "retrieved_ids": [
+          "SYN-04841",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03539",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03539?",
+        "answer": "The stock status of Deluxe Oat Milk Carton Black M417 is in stock (quantity 229). [SYN-03539]",
+        "citations": [
+          "SYN-03539"
+        ],
+        "retrieved_ids": [
+          "SYN-03539",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-02303",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Compact Shipping Label Roll Medium M287?",
+        "answer": "The supplier of Compact Shipping Label Roll Medium M287 is Maplecrest Logistics. [SYN-02303]",
+        "citations": [
+          "SYN-02303"
+        ],
+        "retrieved_ids": [
+          "SYN-02303",
+          "SYN-01713",
+          "SYN-01773",
+          "SYN-00633",
+          "SYN-05093"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-05084",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-05084?",
+        "answer": "The stock status of Pro Hard Hat Blue M563 is in stock (quantity 380). [SYN-05084]",
+        "citations": [
+          "SYN-05084"
+        ],
+        "retrieved_ids": [
+          "SYN-05084",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-04048",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Basic Wi-Fi Router Black M636?",
+        "answer": "The supplier of Basic Wi-Fi Router Black M636 is Maplecrest Logistics. [SYN-04048]",
+        "citations": [
+          "SYN-04048"
+        ],
+        "retrieved_ids": [
+          "SYN-04048",
+          "SYN-03398",
+          "SYN-03148",
+          "SYN-02508",
+          "SYN-03608"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-03257",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-03257?",
+        "answer": "The unit price of Standard Office Chair Green M980 is $432.61. [SYN-03257]",
+        "citations": [
+          "SYN-03257"
+        ],
+        "retrieved_ids": [
+          "SYN-03257",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-00696",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-00696?",
+        "answer": "The stock status of Basic Utility Knife Small M917 is in stock (quantity 147). [SYN-00696]",
+        "citations": [
+          "SYN-00696"
+        ],
+        "retrieved_ids": [
+          "SYN-00696",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-03419",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-03419?",
+        "answer": "The unit price of Industrial Paper Cups Black M565 is $56.59. [SYN-03419]",
+        "citations": [
+          "SYN-03419"
+        ],
+        "retrieved_ids": [
+          "SYN-03419",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-05130",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-05130?",
+        "answer": "The stock status of Compact LED Bulb Medium M893 is in stock (quantity 436). [SYN-05130]",
+        "citations": [
+          "SYN-05130"
+        ],
+        "retrieved_ids": [
+          "SYN-05130",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02013",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02013?",
+        "answer": "The stock status of Industrial Bubble Wrap Roll Grey M595 is in stock (quantity 23). [SYN-02013]",
+        "citations": [
+          "SYN-02013"
+        ],
+        "retrieved_ids": [
+          "SYN-02013",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-04965",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-04965?",
+        "answer": "The stock status of Industrial Disinfectant Spray Grey M273 is in stock (quantity 114). [SYN-04965]",
+        "citations": [
+          "SYN-04965"
+        ],
+        "retrieved_ids": [
+          "SYN-04965",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02131",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02131?",
+        "answer": "The stock status of Pro Bluetooth Speaker Grey M157 is in stock (quantity 247). [SYN-02131]",
+        "citations": [
+          "SYN-02131"
+        ],
+        "retrieved_ids": [
+          "SYN-02131",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-02345",
+        "type": "item_lookup",
+        "question": "What category is SYN-02345?",
+        "answer": "The category of Eco Floor Cleaner Large M287 is Cleaning Supplies. [SYN-02345]",
+        "citations": [
+          "SYN-02345"
+        ],
+        "retrieved_ids": [
+          "SYN-02345",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-01459",
+        "type": "item_lookup",
+        "question": "What category is SYN-01459?",
+        "answer": "The category of Pro Sugar Packets Small M454 is Breakroom. [SYN-01459]",
+        "citations": [
+          "SYN-01459"
+        ],
+        "retrieved_ids": [
+          "SYN-01459",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-01346",
+        "type": "item_lookup",
+        "question": "What category is SYN-01346?",
+        "answer": "The category of Pro Pliers Blue M511 is Tools. [SYN-01346]",
+        "citations": [
+          "SYN-01346"
+        ],
+        "retrieved_ids": [
+          "SYN-01346",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-04134",
+        "type": "item_lookup",
+        "question": "What category is SYN-04134?",
+        "answer": "The category of Deluxe Fire Extinguisher White M569 is Safety Equipment. [SYN-04134]",
+        "citations": [
+          "SYN-04134"
+        ],
+        "retrieved_ids": [
+          "SYN-04134",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-03995",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Standard Paper Towels White M443?",
+        "answer": "The warehouse of Standard Paper Towels White M443 is WH-East. [SYN-03995]",
+        "citations": [
+          "SYN-03995"
+        ],
+        "retrieved_ids": [
+          "SYN-03995",
+          "SYN-04955",
+          "SYN-00715",
+          "SYN-04695",
+          "SYN-00765"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-03633",
+        "type": "item_lookup",
+        "question": "What category is SYN-03633?",
+        "answer": "The category of Portable Bubble Wrap Roll Large M894 is Packaging. [SYN-03633]",
+        "citations": [
+          "SYN-03633"
+        ],
+        "retrieved_ids": [
+          "SYN-03633",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-05174",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-05174?",
+        "answer": "The stock status of Industrial First Aid Kit Large M999 is in stock (quantity 150). [SYN-05174]",
+        "citations": [
+          "SYN-05174"
+        ],
+        "retrieved_ids": [
+          "SYN-05174",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-02892",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-02892?",
+        "answer": "The unit price of Portable Whiteboard Marker Silver M810 is $13.66. [SYN-02892]",
+        "citations": [
+          "SYN-02892"
+        ],
+        "retrieved_ids": [
+          "SYN-02892",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03563",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03563?",
+        "answer": "The stock status of Heavy-Duty Void Fill Peanuts Large M818 is in stock (quantity 472). [SYN-03563]",
+        "citations": [
+          "SYN-03563"
+        ],
+        "retrieved_ids": [
+          "SYN-03563",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-01109",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-01109?",
+        "answer": "The stock status of Premium Oat Milk Carton Blue M462 is low stock (quantity 1). [SYN-01109]",
+        "citations": [
+          "SYN-01109"
+        ],
+        "retrieved_ids": [
+          "SYN-01109",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-04866",
+        "type": "item_lookup",
+        "question": "What category is SYN-04866?",
+        "answer": "The category of Portable Tape Measure Large M225 is Tools. [SYN-04866]",
+        "citations": [
+          "SYN-04866"
+        ],
+        "retrieved_ids": [
+          "SYN-04866",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-02906",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-02906?",
+        "answer": "The unit price of Pro Utility Knife White M846 is $195.97. [SYN-02906]",
+        "citations": [
+          "SYN-02906"
+        ],
+        "retrieved_ids": [
+          "SYN-02906",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-03088",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Pro Patch Panel Red M191?",
+        "answer": "The warehouse of Pro Patch Panel Red M191 is WH-West. [SYN-03088]",
+        "citations": [
+          "SYN-03088"
+        ],
+        "retrieved_ids": [
+          "SYN-03088",
+          "SYN-01488",
+          "SYN-00668",
+          "SYN-03428",
+          "SYN-03348"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-04324",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Deluxe Hi-Vis Vest Black M351?",
+        "answer": "The warehouse of Deluxe Hi-Vis Vest Black M351 is WH-North. [SYN-04324]",
+        "citations": [
+          "SYN-04324"
+        ],
+        "retrieved_ids": [
+          "SYN-04324",
+          "SYN-00864",
+          "SYN-03164",
+          "SYN-01024",
+          "SYN-02054"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-04268",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-04268?",
+        "answer": "The stock status of Eco Network Adapter Silver M939 is in stock (quantity 98). [SYN-04268]",
+        "citations": [
+          "SYN-04268"
+        ],
+        "retrieved_ids": [
+          "SYN-04268",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-03726",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-03726?",
+        "answer": "The unit price of Compact Socket Set Small M257 is $169.11. [SYN-03726]",
+        "citations": [
+          "SYN-03726"
+        ],
+        "retrieved_ids": [
+          "SYN-03726",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-03901",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Deluxe Power Bank Blue M160?",
+        "answer": "The warehouse of Deluxe Power Bank Blue M160 is WH-East. [SYN-03901]",
+        "citations": [
+          "SYN-03901"
+        ],
+        "retrieved_ids": [
+          "SYN-03901",
+          "SYN-05170",
+          "SYN-02961",
+          "SYN-04251",
+          "SYN-04141"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-00479",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Compact Napkins Medium M385?",
+        "answer": "The warehouse of Compact Napkins Medium M385 is WH-East. [SYN-00479]",
+        "citations": [
+          "SYN-00479"
+        ],
+        "retrieved_ids": [
+          "SYN-00479",
+          "SYN-00029",
+          "SYN-00409",
+          "SYN-03812",
+          "SYN-05099"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-00238",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-00238?",
+        "answer": "The unit price of Pro Network Adapter Large M761 is $426.08. [SYN-00238]",
+        "citations": [
+          "SYN-00238"
+        ],
+        "retrieved_ids": [
+          "SYN-00238",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-03745",
+        "type": "item_lookup",
+        "question": "What category is SYN-03745?",
+        "answer": "The category of Eco Microfiber Cloth Green M610 is Cleaning Supplies. [SYN-03745]",
+        "citations": [
+          "SYN-03745"
+        ],
+        "retrieved_ids": [
+          "SYN-03745",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-01565",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-01565?",
+        "answer": "The unit price of Portable Trash Bags Small M529 is $2.26. [SYN-01565]",
+        "citations": [
+          "SYN-01565"
+        ],
+        "retrieved_ids": [
+          "SYN-01565",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-03798",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-03798?",
+        "answer": "The stock status of Industrial PoE Injector White M373 is in stock (quantity 100). [SYN-03798]",
+        "citations": [
+          "SYN-03798"
+        ],
+        "retrieved_ids": [
+          "SYN-03798",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-03248",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Heavy-Duty Ethernet Switch Medium M603?",
+        "answer": "The warehouse of Heavy-Duty Ethernet Switch Medium M603 is WH-South. [SYN-03248]",
+        "citations": [
+          "SYN-03248"
+        ],
+        "retrieved_ids": [
+          "SYN-03248",
+          "SYN-02428",
+          "SYN-03338",
+          "SYN-00018",
+          "SYN-02358"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-05172",
+        "type": "item_lookup",
+        "question": "What category is SYN-05172?",
+        "answer": "The category of Compact File Folder Silver M742 is Office Supplies. [SYN-05172]",
+        "citations": [
+          "SYN-05172"
+        ],
+        "retrieved_ids": [
+          "SYN-05172",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-01486",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Industrial Pliers Blue M991?",
+        "answer": "The warehouse of Industrial Pliers Blue M991 is WH-North. [SYN-01486]",
+        "citations": [
+          "SYN-01486"
+        ],
+        "retrieved_ids": [
+          "SYN-01486",
+          "SYN-01086",
+          "SYN-03416",
+          "SYN-03336",
+          "SYN-02356"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-03033",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Heavy-Duty Corrugated Box White M897?",
+        "answer": "The supplier of Heavy-Duty Corrugated Box White M897 is Sunhollow Goods. [SYN-03033]",
+        "citations": [
+          "SYN-03033"
+        ],
+        "retrieved_ids": [
+          "SYN-03033",
+          "SYN-04653",
+          "SYN-01143",
+          "SYN-04393",
+          "SYN-03173"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02797",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02797?",
+        "answer": "The stock status of Premium Bookshelf Black M717 is in stock (quantity 220). [SYN-02797]",
+        "citations": [
+          "SYN-02797"
+        ],
+        "retrieved_ids": [
+          "SYN-02797",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-04365",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Eco Scrub Brush Blue M450?",
+        "answer": "The warehouse of Eco Scrub Brush Blue M450 is WH-East. [SYN-04365]",
+        "citations": [
+          "SYN-04365"
+        ],
+        "retrieved_ids": [
+          "SYN-04365",
+          "SYN-01235",
+          "SYN-04015",
+          "SYN-04175",
+          "SYN-01375"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-03417",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-03417?",
+        "answer": "The unit price of Compact Standing Desk Large M655 is $542.45. [SYN-03417]",
+        "citations": [
+          "SYN-03417"
+        ],
+        "retrieved_ids": [
+          "SYN-03417",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-02209",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Heavy-Duty Sugar Packets Small M506?",
+        "answer": "The warehouse of Heavy-Duty Sugar Packets Small M506 is WH-North. [SYN-02209]",
+        "citations": [
+          "SYN-02209"
+        ],
+        "retrieved_ids": [
+          "SYN-02209",
+          "SYN-00169",
+          "SYN-02129",
+          "SYN-00159",
+          "SYN-03849"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-03413",
+        "type": "item_lookup",
+        "question": "What category is SYN-03413?",
+        "answer": "The category of Portable Bubble Wrap Roll Red M882 is Packaging. [SYN-03413]",
+        "citations": [
+          "SYN-03413"
+        ],
+        "retrieved_ids": [
+          "SYN-03413",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-03604",
+        "type": "item_lookup",
+        "question": "What category is SYN-03604?",
+        "answer": "The category of Premium Safety Goggles Medium M998 is Safety Equipment. [SYN-03604]",
+        "citations": [
+          "SYN-03604"
+        ],
+        "retrieved_ids": [
+          "SYN-03604",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-04147",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-04147?",
+        "answer": "The unit price of Standard Stool Medium M737 is $527.72. [SYN-04147]",
+        "citations": [
+          "SYN-04147"
+        ],
+        "retrieved_ids": [
+          "SYN-04147",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-02833",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Compact Stretch Film Small M173?",
+        "answer": "The supplier of Compact Stretch Film Small M173 is Quarrystone Merchants. [SYN-02833]",
+        "citations": [
+          "SYN-02833"
+        ],
+        "retrieved_ids": [
+          "SYN-02833",
+          "SYN-04543",
+          "SYN-02063",
+          "SYN-02983",
+          "SYN-03543"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-02096",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Deluxe Claw Hammer Red M926?",
+        "answer": "The supplier of Deluxe Claw Hammer Red M926 is Northwind Supply Co. [SYN-02096]",
+        "citations": [
+          "SYN-02096"
+        ],
+        "retrieved_ids": [
+          "SYN-02096",
+          "SYN-04116",
+          "SYN-04586",
+          "SYN-00956",
+          "SYN-05176"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-00860",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Portable Flood Light Red M154?",
+        "answer": "The warehouse of Portable Flood Light Red M154 is WH-North. [SYN-00860]",
+        "citations": [
+          "SYN-00860"
+        ],
+        "retrieved_ids": [
+          "SYN-00860",
+          "SYN-03440",
+          "SYN-00110",
+          "SYN-00550",
+          "SYN-04690"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-00894",
+        "type": "item_lookup",
+        "question": "What category is SYN-00894?",
+        "answer": "The category of Premium Safety Goggles Green M132 is Safety Equipment. [SYN-00894]",
+        "citations": [
+          "SYN-00894"
+        ],
+        "retrieved_ids": [
+          "SYN-00894",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-02997",
+        "type": "item_lookup",
+        "question": "What category is SYN-02997?",
+        "answer": "The category of Pro Monitor Stand Medium M570 is Furniture. [SYN-02997]",
+        "citations": [
+          "SYN-02997"
+        ],
+        "retrieved_ids": [
+          "SYN-02997",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-05118",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-05118?",
+        "answer": "The unit price of Deluxe Fiber Transceiver Large M481 is $243.09. [SYN-05118]",
+        "citations": [
+          "SYN-05118"
+        ],
+        "retrieved_ids": [
+          "SYN-05118",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-04371",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Deluxe Bluetooth Speaker Small M693?",
+        "answer": "The warehouse of Deluxe Bluetooth Speaker Small M693 is WH-South. [SYN-04371]",
+        "citations": [
+          "SYN-04371"
+        ],
+        "retrieved_ids": [
+          "SYN-04371",
+          "SYN-00141",
+          "SYN-01791",
+          "SYN-04811",
+          "SYN-01591"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-02145",
+        "type": "item_lookup",
+        "question": "What category is SYN-02145?",
+        "answer": "The category of Premium Paper Towels Medium M911 is Cleaning Supplies. [SYN-02145]",
+        "citations": [
+          "SYN-02145"
+        ],
+        "retrieved_ids": [
+          "SYN-02145",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-04123",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-04123?",
+        "answer": "The unit price of Eco Stretch Film Green M340 is $68.15. [SYN-04123]",
+        "citations": [
+          "SYN-04123"
+        ],
+        "retrieved_ids": [
+          "SYN-04123",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "warehouse_by_name:SYN-03383",
+        "type": "item_lookup",
+        "question": "Which warehouse stores the Eco Packing Tape Blue M177?",
+        "answer": "The warehouse of Eco Packing Tape Blue M177 is WH-South. [SYN-03383]",
+        "citations": [
+          "SYN-03383"
+        ],
+        "retrieved_ids": [
+          "SYN-03383",
+          "SYN-03363",
+          "SYN-03733",
+          "SYN-03083",
+          "SYN-01723"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "stock_by_id:SYN-02478",
+        "type": "item_lookup",
+        "question": "What is the stock status of SYN-02478?",
+        "answer": "The stock status of Industrial PoE Injector Blue M567 is in stock (quantity 436). [SYN-02478]",
+        "citations": [
+          "SYN-02478"
+        ],
+        "retrieved_ids": [
+          "SYN-02478",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-00051",
+        "type": "item_lookup",
+        "question": "What category is SYN-00051?",
+        "answer": "The category of Heavy-Duty Bluetooth Speaker Large M619 is Electronics. [SYN-00051]",
+        "citations": [
+          "SYN-00051"
+        ],
+        "retrieved_ids": [
+          "SYN-00051",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-00734",
+        "type": "item_lookup",
+        "question": "What category is SYN-00734?",
+        "answer": "The category of Heavy-Duty Hi-Vis Vest Green M197 is Safety Equipment. [SYN-00734]",
+        "citations": [
+          "SYN-00734"
+        ],
+        "retrieved_ids": [
+          "SYN-00734",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "price_by_id:SYN-05023",
+        "type": "item_lookup",
+        "question": "What is the unit price of SYN-05023?",
+        "answer": "The unit price of Industrial Void Fill Peanuts Blue M640 is $52.32. [SYN-05023]",
+        "citations": [
+          "SYN-05023"
+        ],
+        "retrieved_ids": [
+          "SYN-05023",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "supplier_by_name:SYN-00471",
+        "type": "item_lookup",
+        "question": "Which supplier supplies the Portable USB-C Hub Green M810?",
+        "answer": "The supplier of Portable USB-C Hub Green M810 is Maplecrest Logistics. [SYN-00471]",
+        "citations": [
+          "SYN-00471"
+        ],
+        "retrieved_ids": [
+          "SYN-00471",
+          "SYN-01921",
+          "SYN-01401",
+          "SYN-01091",
+          "SYN-03601"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "category_by_id:SYN-01448",
+        "type": "item_lookup",
+        "question": "What category is SYN-01448?",
+        "answer": "The category of Standard Fiber Transceiver Black M710 is Networking. [SYN-01448]",
+        "citations": [
+          "SYN-01448"
+        ],
+        "retrieved_ids": [
+          "SYN-01448",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01389"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "list:USB-C Hub",
+        "type": "list",
+        "question": "List usb-c hub items",
+        "answer": "Matching inventory items include: Industrial USB-C Hub Medium M859 [SYN-02821]; Compact USB-C Hub Black M405 [SYN-00931]; Industrial USB-C Hub Red M894 [SYN-04031]; Industrial USB-C Hub Black M225 [SYN-00921]; Basic USB-C Hub Red M487 [SYN-00391].",
+        "citations": [
+          "SYN-02821",
+          "SYN-00931",
+          "SYN-04031",
+          "SYN-00921",
+          "SYN-00391"
+        ],
+        "retrieved_ids": [
+          "SYN-02821",
+          "SYN-00931",
+          "SYN-04031",
+          "SYN-00921",
+          "SYN-00391"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Rack Shelf",
+        "type": "list",
+        "question": "List rack shelf items",
+        "answer": "Matching inventory items include: Compact Rack Shelf Green M486 [SYN-01538]; Compact Rack Shelf Red M666 [SYN-04928]; Eco Rack Shelf Blue M467 [SYN-00748]; Basic Rack Shelf Green M627 [SYN-03508]; Eco Rack Shelf Silver M219 [SYN-04908].",
+        "citations": [
+          "SYN-01538",
+          "SYN-04928",
+          "SYN-00748",
+          "SYN-03508",
+          "SYN-04908"
+        ],
+        "retrieved_ids": [
+          "SYN-01538",
+          "SYN-04928",
+          "SYN-00748",
+          "SYN-03508",
+          "SYN-04908"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Paper Clip Box",
+        "type": "list",
+        "question": "List paper clip box items",
+        "answer": "Matching inventory items include: Standard Paper Clip Box Red M859 [SYN-04192]; Premium Paper Clip Box Black M355 [SYN-04072]; Standard Paper Clip Box Small M530 [SYN-03182]; Eco Paper Clip Box White M824 [SYN-05062]; Basic Paper Clip Box Blue M288 [SYN-02432].",
+        "citations": [
+          "SYN-04192",
+          "SYN-04072",
+          "SYN-03182",
+          "SYN-05062",
+          "SYN-02432"
+        ],
+        "retrieved_ids": [
+          "SYN-04192",
+          "SYN-04072",
+          "SYN-03182",
+          "SYN-05062",
+          "SYN-02432"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Bottled Water Case",
+        "type": "list",
+        "question": "List bottled water case items",
+        "answer": "Matching inventory items include: Portable Bottled Water Case Black M894 [SYN-02599]; Eco Bottled Water Case Medium M859 [SYN-01709]; Portable Bottled Water Case Small M289 [SYN-03859]; Portable Bottled Water Case Small M512 [SYN-03989]; Compact Bottled Water Case Large M917 [SYN-04229].",
+        "citations": [
+          "SYN-02599",
+          "SYN-01709",
+          "SYN-03859",
+          "SYN-03989",
+          "SYN-04229"
+        ],
+        "retrieved_ids": [
+          "SYN-02599",
+          "SYN-01709",
+          "SYN-03859",
+          "SYN-03989",
+          "SYN-04229"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Notebook",
+        "type": "list",
+        "question": "List notebook items",
+        "answer": "Matching inventory items include: Compact Notebook Large M213 [SYN-01162]; Premium Notebook Large M515 [SYN-00682]; Basic Notebook Green M664 [SYN-01582].",
+        "citations": [
+          "SYN-01162",
+          "SYN-00682",
+          "SYN-01582"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-01162",
+          "SYN-00682",
+          "SYN-01582"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:File Folder",
+        "type": "list",
+        "question": "List file folder items",
+        "answer": "Matching inventory items include: Premium File Folder Silver M405 [SYN-03782]; Standard File Folder White M508 [SYN-00542]; Pro File Folder Green M664 [SYN-01422]; Pro File Folder Medium M982 [SYN-03202]; Standard File Folder Large M821 [SYN-00232].",
+        "citations": [
+          "SYN-03782",
+          "SYN-00542",
+          "SYN-01422",
+          "SYN-03202",
+          "SYN-00232"
+        ],
+        "retrieved_ids": [
+          "SYN-03782",
+          "SYN-00542",
+          "SYN-01422",
+          "SYN-03202",
+          "SYN-00232"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Disinfectant Spray",
+        "type": "list",
+        "question": "List disinfectant spray items",
+        "answer": "Matching inventory items include: Standard Disinfectant Spray Large M194 [SYN-00605]; Eco Disinfectant Spray Large M245 [SYN-04735]; Basic Disinfectant Spray White M694 [SYN-01155]; Standard Disinfectant Spray Small M311 [SYN-04135]; Eco Disinfectant Spray Grey M911 [SYN-02165].",
+        "citations": [
+          "SYN-00605",
+          "SYN-04735",
+          "SYN-01155",
+          "SYN-04135",
+          "SYN-02165"
+        ],
+        "retrieved_ids": [
+          "SYN-00605",
+          "SYN-04735",
+          "SYN-01155",
+          "SYN-04135",
+          "SYN-02165"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Pliers",
+        "type": "list",
+        "question": "List pliers items",
+        "answer": "Matching inventory items include: Portable Pliers Green M515 [SYN-04426]; Compact Pliers Small M449 [SYN-03796]; Compact Pliers Large M367 [SYN-01686].",
+        "citations": [
+          "SYN-04426",
+          "SYN-03796",
+          "SYN-01686"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-04426",
+          "SYN-03796",
+          "SYN-01686"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Corrugated Box",
+        "type": "list",
+        "question": "List corrugated box items",
+        "answer": "Matching inventory items include: Compact Corrugated Box Grey M594 [SYN-00693]; Compact Corrugated Box Large M181 [SYN-03003]; Premium Corrugated Box Red M515 [SYN-05063]; Compact Corrugated Box Red M259 [SYN-03503]; Compact Corrugated Box Small M208 [SYN-02973].",
+        "citations": [
+          "SYN-00693",
+          "SYN-03003",
+          "SYN-05063",
+          "SYN-03503",
+          "SYN-02973"
+        ],
+        "retrieved_ids": [
+          "SYN-00693",
+          "SYN-03003",
+          "SYN-05063",
+          "SYN-03503",
+          "SYN-02973"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Scrub Brush",
+        "type": "list",
+        "question": "List scrub brush items",
+        "answer": "Matching inventory items include: Deluxe Scrub Brush Silver M515 [SYN-01815]; Premium Scrub Brush Small M627 [SYN-00215]; Portable Scrub Brush Red M162 [SYN-00375]; Portable Scrub Brush Blue M527 [SYN-03305]; Basic Scrub Brush Medium M384 [SYN-01615].",
+        "citations": [
+          "SYN-01815",
+          "SYN-00215",
+          "SYN-00375",
+          "SYN-03305",
+          "SYN-01615"
+        ],
+        "retrieved_ids": [
+          "SYN-01815",
+          "SYN-00215",
+          "SYN-00375",
+          "SYN-03305",
+          "SYN-01615"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Conference Table",
+        "type": "list",
+        "question": "List conference table items",
+        "answer": "Matching inventory items include: Compact Conference Table Grey M485 [SYN-04847]; Compact Conference Table Blue M466 [SYN-01287]; Portable Conference Table Medium M533 [SYN-00347]; Portable Conference Table Grey M594 [SYN-02557]; Deluxe Conference Table White M773 [SYN-02967].",
+        "citations": [
+          "SYN-04847",
+          "SYN-01287",
+          "SYN-00347",
+          "SYN-02557",
+          "SYN-02967"
+        ],
+        "retrieved_ids": [
+          "SYN-04847",
+          "SYN-01287",
+          "SYN-00347",
+          "SYN-02557",
+          "SYN-02967"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "list:Screwdriver Set",
+        "type": "list",
+        "question": "List screwdriver set items",
+        "answer": "Matching inventory items include: Pro Screwdriver Set Red M162 [SYN-03006]; Eco Screwdriver Set Silver M859 [SYN-03366]; Basic Screwdriver Set Blue M506 [SYN-03836]; Eco Screwdriver Set Black M570 [SYN-00666]; Pro Screwdriver Set White M560 [SYN-00206].",
+        "citations": [
+          "SYN-03006",
+          "SYN-03366",
+          "SYN-03836",
+          "SYN-00666",
+          "SYN-00206"
+        ],
+        "retrieved_ids": [
+          "SYN-03006",
+          "SYN-03366",
+          "SYN-03836",
+          "SYN-00666",
+          "SYN-00206"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "cited_items_relevant": true,
+        "passed": true
+      },
+      {
+        "id": "doc:0",
+        "type": "document",
+        "question": "What is the standard supplier lead time?",
+        "answer": "Standard supplier lead time is 7 calendar days for domestic orders. [DOC:synthetic_supplier_terms.md#0]",
+        "citations": [
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_supplier_terms.md#0",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-04259",
+          "SYN-03549"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "doc:1",
+        "type": "document",
+        "question": "When are returns of unopened goods accepted?",
+        "answer": "Returns of unopened goods are accepted within 30 days of delivery. [DOC:synthetic_supplier_terms.md#0]",
+        "citations": [
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_supplier_terms.md#0",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-01041",
+          "SYN-05179"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "doc:3",
+        "type": "document",
+        "question": "What discount do bulk orders above 200 units receive?",
+        "answer": "Bulk orders above 200 units receive a 5 percent discount from all suppliers. [DOC:synthetic_supplier_terms.md#0]",
+        "citations": [
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01701",
+          "SYN-02233",
+          "SYN-00211",
+          "SYN-01757"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "doc:4",
+        "type": "document",
+        "question": "How quickly should low stock items be reordered?",
+        "answer": "Low stock items should be reordered within 3 business days. [DOC:synthetic_reorder_policy.md#0]",
+        "citations": [
+          "DOC:synthetic_reorder_policy.md#0"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-00409",
+          "SYN-04319"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "doc:5",
+        "type": "document",
+        "question": "How quickly should out of stock items be reordered?",
+        "answer": "Out of stock items should be reordered within 1 business day. [DOC:synthetic_reorder_policy.md#0]",
+        "citations": [
+          "DOC:synthetic_reorder_policy.md#0"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041",
+          "SYN-00843",
+          "SYN-04703"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "doc:7",
+        "type": "document",
+        "question": "Which warehouses store the inventory?",
+        "answer": "The inventory is stored across four warehouses: WH-North, WH-South, WH-East and WH-West. [DOC:synthetic_warehouse_guide.md#0]",
+        "citations": [
+          "DOC:synthetic_warehouse_guide.md#0"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_reorder_policy.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "doc:8",
+        "type": "document",
+        "question": "Where are fragile Electronics and Lighting items kept?",
+        "answer": "Fragile Electronics and Lighting items are kept on padded shelving. [DOC:synthetic_warehouse_guide.md#0]",
+        "citations": [
+          "DOC:synthetic_warehouse_guide.md#0"
+        ],
+        "retrieved_ids": [
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-04150",
+          "SYN-00280"
+        ],
+        "citations_in_retrieved": true,
+        "facts_present": true,
+        "has_citation": true,
+        "citation_relevant": true,
+        "not_refused": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:0",
+        "type": "unanswerable",
+        "question": "What is the warranty period for item SYN-02911? (held-out 0)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-02911",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-01041",
+          "SYN-05179"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:1",
+        "type": "unanswerable",
+        "question": "What is the weight of Portable Track Light Silver M785? (held-out 1)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-01190",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-02430",
+          "SYN-01990"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:2",
+        "type": "unanswerable",
+        "question": "What is the price of Quantum Flux Capacitor Deluxe test-2?",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-03075",
+          "SYN-04534"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:3",
+        "type": "unanswerable",
+        "question": "What is the country of origin of Eco Adjustable Wrench Large M952? (held-out 3)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-05166",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-04203",
+          "SYN-04376"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:4",
+        "type": "unanswerable",
+        "question": "Who is the CEO of Ironvale Trading? (held-out 4)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01966",
+          "SYN-00644"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:5",
+        "type": "unanswerable",
+        "question": "What is the capital of France? (held-out 5)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-01041",
+          "SYN-05179"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:6",
+        "type": "unanswerable",
+        "question": "What is the warranty period for item SYN-05172? (held-out 6)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-05172",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-00644",
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:7",
+        "type": "unanswerable",
+        "question": "What is the weight of Premium Stapler Black M393? (held-out 7)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-00182",
+          "DOC:synthetic_supplier_terms.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-04491"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:8",
+        "type": "unanswerable",
+        "question": "What is the price of Quantum Flux Capacitor Deluxe test-8?",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-04534",
+          "SYN-02009"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:9",
+        "type": "unanswerable",
+        "question": "What is the country of origin of Pro Notebook Green M582? (held-out 9)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-03132",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01912",
+          "DOC:synthetic_warehouse_guide.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:10",
+        "type": "unanswerable",
+        "question": "Who is the CEO of Cedarline Wholesale? (held-out 10)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-00843",
+          "SYN-04151",
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:11",
+        "type": "unanswerable",
+        "question": "What is the capital of France? (held-out 11)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-03394",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:12",
+        "type": "unanswerable",
+        "question": "What is the warranty period for item SYN-02664? (held-out 12)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-02664",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:13",
+        "type": "unanswerable",
+        "question": "What is the weight of Industrial Oat Milk Carton Green M801? (held-out 13)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-01099",
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-04659",
+          "SYN-00829",
+          "SYN-00639"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:14",
+        "type": "unanswerable",
+        "question": "What is the price of Quantum Flux Capacitor Deluxe test-14?",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-04534",
+          "SYN-01329"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:15",
+        "type": "unanswerable",
+        "question": "What is the country of origin of Heavy-Duty Trash Bags Blue M599? (held-out 15)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-02185",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-00165",
+          "SYN-04275"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:16",
+        "type": "unanswerable",
+        "question": "Who is the CEO of Cedarline Wholesale? (held-out 16)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-00843",
+          "SYN-04151",
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:17",
+        "type": "unanswerable",
+        "question": "What is the capital of France? (held-out 17)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-02285",
+          "SYN-01041"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:18",
+        "type": "unanswerable",
+        "question": "What is the warranty period for item SYN-01044? (held-out 18)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-01044",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-02755",
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:19",
+        "type": "unanswerable",
+        "question": "What is the weight of Compact Wireless Mouse Silver M827? (held-out 19)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-04641",
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-02991",
+          "SYN-04971",
+          "SYN-04981"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:20",
+        "type": "unanswerable",
+        "question": "What is the price of Quantum Flux Capacitor Deluxe test-20?",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-04534",
+          "SYN-03159"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:21",
+        "type": "unanswerable",
+        "question": "What is the country of origin of Premium Glass Cleaner Silver M332? (held-out 21)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-03455",
+          "SYN-02285",
+          "DOC:synthetic_supplier_terms.md#0",
+          "DOC:synthetic_warehouse_guide.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:22",
+        "type": "unanswerable",
+        "question": "Who is the CEO of Northwind Supply Co? (held-out 22)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-01912",
+          "SYN-03676",
+          "SYN-02322"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:23",
+        "type": "unanswerable",
+        "question": "What is the capital of France? (held-out 23)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041",
+          "SYN-05179"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:24",
+        "type": "unanswerable",
+        "question": "What is the warranty period for item SYN-02933? (held-out 24)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-02933",
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-03247",
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:25",
+        "type": "unanswerable",
+        "question": "What is the weight of Portable Oat Milk Carton Green M355? (held-out 25)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "SYN-00369",
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-04649",
+          "SYN-04299",
+          "SYN-02019"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:26",
+        "type": "unanswerable",
+        "question": "What is the price of Quantum Flux Capacitor Deluxe test-26?",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-04534",
+          "SYN-02742"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:27",
+        "type": "unanswerable",
+        "question": "What is the country of origin of Heavy-Duty Stapler Red M965? (held-out 27)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "SYN-00282",
+          "DOC:synthetic_supplier_terms.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-00843"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:28",
+        "type": "unanswerable",
+        "question": "Who is the CEO of Bluepeak Distributors? (held-out 28)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "SYN-05179",
+          "SYN-04703",
+          "DOC:synthetic_supplier_terms.md#0"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      },
+      {
+        "id": "unanswerable:test:29",
+        "type": "unanswerable",
+        "question": "What is the capital of France? (held-out 29)",
+        "answer": "I don't know: the answer is not in the provided context.",
+        "citations": [],
+        "retrieved_ids": [
+          "DOC:synthetic_reorder_policy.md#0",
+          "DOC:synthetic_warehouse_guide.md#0",
+          "DOC:synthetic_supplier_terms.md#0",
+          "SYN-01041",
+          "SYN-05179"
+        ],
+        "citations_in_retrieved": true,
+        "correctly_refused": true,
+        "no_citations": true,
+        "passed": true
+      }
+    ]
+  },
+  "sorting_test": {
+    "test_size": 1051,
+    "leakage_check": {
+      "train_test_overlap": 0,
+      "dev_test_overlap": 0
+    },
+    "sorter_info": {
+      "sorter": "tfidf_logreg",
+      "C": 1.0,
+      "dev_accuracy_by_C": {
+        "0.1": 1.0,
+        "1.0": 1.0,
+        "10.0": 1.0
+      },
+      "train_size": 3057,
+      "dev_size": 1092,
+      "test_size": 1051,
+      "trained_on": "train split only; C tuned on dev split only"
+    },
+    "keyword_rules": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "tfidf_logreg": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "langchain_sort_chain": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "provider": "local"
+    },
+    "sorted_inventory_counts_all_items": {
+      "Breakroom": 520,
+      "Cleaning Supplies": 520,
+      "Electronics": 520,
+      "Furniture": 520,
+      "Lighting": 520,
+      "Networking": 520,
+      "Office Supplies": 520,
+      "Packaging": 520,
+      "Safety Equipment": 520,
+      "Tools": 520
+    },
+    "whole_inventory_label_agreement_note": "includes train/dev items, so it is descriptive, not a held-out metric",
+    "whole_inventory_label_agreement": 1.0
+  }
+}
