@@ -1,0 +1,30 @@
+{
+  "dataset": "rag-inventory-showcase synthetic evaluation questions",
+  "is_synthetic": true,
+  "seed": 20261218,
+  "catalog_path": "rag_inventory/data/synthetic_inventory_5200.csv",
+  "catalog_sha256": "8cd2d4d2ee45e51c04d8dcbdf1c6ceb897a006956612bf6c73f52099725267e2",
+  "catalog_rows": 5200,
+  "catalog_columns": [
+    "item_id",
+    "name",
+    "description",
+    "category",
+    "supplier",
+    "quantity",
+    "reorder_level",
+    "unit_price",
+    "warehouse",
+    "stock_status",
+    "data_source"
+  ],
+  "eval_questions": 40,
+  "question_types": {
+    "lookup": 8,
+    "filtering": 10,
+    "category_count": 7,
+    "comparison": 7,
+    "aggregation": 8
+  },
+  "document_questions": 10
+}
