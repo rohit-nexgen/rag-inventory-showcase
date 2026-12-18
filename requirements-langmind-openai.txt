@@ -1,0 +1,3 @@
+# OPTIONAL: only needed for the explicit --provider openai path (paid API calls).
+-r requirements-rag.txt
+langchain-openai>=1.0

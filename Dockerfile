@@ -13,7 +13,7 @@ RUN groupadd --system app && useradd --system --gid app --home-dir /app app
 
 COPY . .
 RUN found=0; \
-    for f in requirements.txt requirements-*.txt api/requirements.txt api/requirements-*.txt; do \
+    for f in requirements.txt requirements-rag.txt api/requirements.txt api/requirements-*.txt; do \
       if [ -f "$f" ]; then pip install -r "$f"; found=1; fi; \
     done; \
     if [ "$found" = 0 ]; then pip install fastapi "uvicorn[standard]" pydantic python-multipart langchain-core langchain-openai numpy scikit-learn; fi

@@ -1,0 +1,5 @@
+# Dependencies for the RAG / LLM logic in rag_inventory/ (LangMind). Offline by default.
+langchain-core>=1.0
+scikit-learn>=1.4
+numpy>=1.26
+pytest>=8.0
