@@ -225,12 +225,17 @@ def create_app(settings: Settings | None = None, components: Components | None =
         filename = Path(file.filename or "").name
         if not filename:
             raise ApiError(422, "validation_error", "Uploaded file must have a filename")
+        suffix = Path(filename).suffix.lower()
         content = await file.read(settings.max_upload_bytes + 1)
         if len(content) > settings.max_upload_bytes:
             raise ApiError(413, "payload_too_large",
                            f"File exceeds the {settings.max_upload_bytes} byte limit")
         if not content:
             raise ApiError(422, "validation_error", "Uploaded file is empty")
+        if suffix not in FallbackDocumentStore.SUPPORTED_SUFFIXES:
+            raise ApiError(415, "unsupported_media_type",
+                           f"Unsupported document type '{suffix or '(none)'}'",
+                           {"supported": sorted(FallbackDocumentStore.SUPPORTED_SUFFIXES)})
         try:
             rec = await app.state.components.documents.ingest(filename, content, file.content_type, meta)
         except UnsupportedDocumentType as exc:
